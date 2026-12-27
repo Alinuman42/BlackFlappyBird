@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - maps
+  - obstacles
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - obstacles
+  - background
+  - Bird
+  - Layer1
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: "G\xF6ky\xFCz\xFC"
+    uniqueID: 2803449893
+    locked: 0
+  - name: Uzak Harabeler
+    uniqueID: 1967582955
+    locked: 0
+  - name: Particle System
+    uniqueID: 4055728635
+    locked: 0
+  - name: yakin cevre
+    uniqueID: 572495721
+    locked: 0
+  - name: "\xF6n plan"
+    uniqueID: 902734257
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  - background1
+  - obstacle1

@@ -1,0 +1,79 @@
+[
+  {
+    "Name": "P01_Bloom",
+    "Width": 260,
+    "Height": 355,
+    "Layers": 4,
+    "Components": "P01_Bloom-TopCap, P01_Bloom-BottomCap, P01_Bloom-Vine, P01_Bloom-StoneBody"
+  },
+  {
+    "Name": "P02_Thicket",
+    "Width": 260,
+    "Height": 230,
+    "Layers": 4,
+    "Components": "P02_Thicket-TopCap, P02_Thicket-BottomCap, P02_Thicket-Vine, P02_Thicket-StoneBody"
+  },
+  {
+    "Name": "P03_Briar",
+    "Width": 260,
+    "Height": 665,
+    "Layers": 4,
+    "Components": "P03_Briar-TopCap, P03_Briar-BottomCap, P03_Briar-Vine, P03_Briar-StoneBody"
+  },
+  {
+    "Name": "P04_Twisted",
+    "Width": 260,
+    "Height": 665,
+    "Layers": 4,
+    "Components": "P04_Twisted-TopCap, P04_Twisted-BottomCap, P04_Twisted-Vine, P04_Twisted-StoneBody"
+  },
+  {
+    "Name": "P05_CrystalLattice",
+    "Width": 260,
+    "Height": 665,
+    "Layers": 6,
+    "Components": "P05_CrystalLattice-TopCap, P05_CrystalLattice-BottomCap, P05_CrystalLattice-UpperCrystal, P05_CrystalLattice-LowerCrystal, P05_CrystalLattice-Vine, P05_CrystalLattice-StoneBody"
+  },
+  {
+    "Name": "H01_Crown",
+    "Width": 260,
+    "Height": 250,
+    "Layers": 4,
+    "Components": "H01_Crown-CeilingCap, H01_Crown-ThornTip, H01_Crown-LeafCanopy, H01_Crown-RootVines"
+  },
+  {
+    "Name": "H02_TwinThorns",
+    "Width": 260,
+    "Height": 238,
+    "Layers": 4,
+    "Components": "H02_TwinThorns-CeilingCap, H02_TwinThorns-ThornTip, H02_TwinThorns-LeafCanopy, H02_TwinThorns-RootVines"
+  },
+  {
+    "Name": "H03_Spike",
+    "Width": 260,
+    "Height": 230,
+    "Layers": 4,
+    "Components": "H03_Spike-CeilingCap, H03_Spike-ThornTip, H03_Spike-LeafCanopy, H03_Spike-RootVines"
+  },
+  {
+    "Name": "H04_LongCascade",
+    "Width": 260,
+    "Height": 370,
+    "Layers": 4,
+    "Components": "H04_LongCascade-CeilingCap, H04_LongCascade-ThornTip, H04_LongCascade-LeafCanopy, H04_LongCascade-RootVines"
+  },
+  {
+    "Name": "H05_CrystalDrop",
+    "Width": 260,
+    "Height": 315,
+    "Layers": 4,
+    "Components": "H05_CrystalDrop-CeilingCap, H05_CrystalDrop-Crystal, H05_CrystalDrop-LeafCanopy, H05_CrystalDrop-RootVines"
+  },
+  {
+    "Name": "H06_LongTendril",
+    "Width": 260,
+    "Height": 400,
+    "Layers": 4,
+    "Components": "H06_LongTendril-CeilingCap, H06_LongTendril-ThornTip, H06_LongTendril-LeafCanopy, H06_LongTendril-RootVines"
+  }
+]

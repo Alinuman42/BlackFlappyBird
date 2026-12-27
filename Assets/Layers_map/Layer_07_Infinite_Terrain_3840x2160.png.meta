@@ -1,0 +1,4277 @@
+fileFormatVersion: 2
+guid: bc7cf80dd96aa184597e4d23c49bc069
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8780410430255548519
+    second: Layer_07_Infinite_Terrain_3840x2160_0
+  - first:
+      213: 4393937703520370319
+    second: Layer_07_Infinite_Terrain_3840x2160_1
+  - first:
+      213: 1319220743488663954
+    second: Layer_07_Infinite_Terrain_3840x2160_2
+  - first:
+      213: -6275828502144110138
+    second: Layer_07_Infinite_Terrain_3840x2160_3
+  - first:
+      213: -942445515271714685
+    second: Layer_07_Infinite_Terrain_3840x2160_4
+  - first:
+      213: -5367255656604235412
+    second: Layer_07_Infinite_Terrain_3840x2160_5
+  - first:
+      213: 245948177440669474
+    second: Layer_07_Infinite_Terrain_3840x2160_6
+  - first:
+      213: -180237654036586065
+    second: Layer_07_Infinite_Terrain_3840x2160_7
+  - first:
+      213: -534208590010668712
+    second: Layer_07_Infinite_Terrain_3840x2160_8
+  - first:
+      213: -1184804624868333369
+    second: Layer_07_Infinite_Terrain_3840x2160_9
+  - first:
+      213: 1675429910843003923
+    second: Layer_07_Infinite_Terrain_3840x2160_10
+  - first:
+      213: -6958205426989361699
+    second: Layer_07_Infinite_Terrain_3840x2160_11
+  - first:
+      213: -4071848413155234853
+    second: Layer_07_Infinite_Terrain_3840x2160_12
+  - first:
+      213: 1637154046852051174
+    second: Layer_07_Infinite_Terrain_3840x2160_13
+  - first:
+      213: -8510614123244628301
+    second: Layer_07_Infinite_Terrain_3840x2160_14
+  - first:
+      213: 4886074974601273150
+    second: Layer_07_Infinite_Terrain_3840x2160_15
+  - first:
+      213: 4261437109004459267
+    second: Layer_07_Infinite_Terrain_3840x2160_16
+  - first:
+      213: -5595780188143482588
+    second: Layer_07_Infinite_Terrain_3840x2160_17
+  - first:
+      213: -4584873755878329718
+    second: Layer_07_Infinite_Terrain_3840x2160_18
+  - first:
+      213: 8730003737486682130
+    second: Layer_07_Infinite_Terrain_3840x2160_19
+  - first:
+      213: -8637572134390005721
+    second: Layer_07_Infinite_Terrain_3840x2160_20
+  - first:
+      213: 3294087181980212915
+    second: Layer_07_Infinite_Terrain_3840x2160_21
+  - first:
+      213: 5888667209142128105
+    second: Layer_07_Infinite_Terrain_3840x2160_22
+  - first:
+      213: 4226557477884391333
+    second: Layer_07_Infinite_Terrain_3840x2160_23
+  - first:
+      213: -8163685711616871979
+    second: Layer_07_Infinite_Terrain_3840x2160_24
+  - first:
+      213: -3545305035832640976
+    second: Layer_07_Infinite_Terrain_3840x2160_25
+  - first:
+      213: 2161323332878367250
+    second: Layer_07_Infinite_Terrain_3840x2160_26
+  - first:
+      213: 3552501480341812197
+    second: Layer_07_Infinite_Terrain_3840x2160_27
+  - first:
+      213: 8452364573019880404
+    second: Layer_07_Infinite_Terrain_3840x2160_28
+  - first:
+      213: 2469650297672155431
+    second: Layer_07_Infinite_Terrain_3840x2160_29
+  - first:
+      213: -2515752317219283671
+    second: Layer_07_Infinite_Terrain_3840x2160_30
+  - first:
+      213: -3806211763133442022
+    second: Layer_07_Infinite_Terrain_3840x2160_31
+  - first:
+      213: 492942507145599885
+    second: Layer_07_Infinite_Terrain_3840x2160_32
+  - first:
+      213: 8880702018625538155
+    second: Layer_07_Infinite_Terrain_3840x2160_33
+  - first:
+      213: -1597180859079536299
+    second: Layer_07_Infinite_Terrain_3840x2160_34
+  - first:
+      213: -2485215957800941739
+    second: Layer_07_Infinite_Terrain_3840x2160_35
+  - first:
+      213: -5231086579812066253
+    second: Layer_07_Infinite_Terrain_3840x2160_36
+  - first:
+      213: -5003142957481889381
+    second: Layer_07_Infinite_Terrain_3840x2160_37
+  - first:
+      213: 7214037173226074704
+    second: Layer_07_Infinite_Terrain_3840x2160_38
+  - first:
+      213: 4609954580435035587
+    second: Layer_07_Infinite_Terrain_3840x2160_39
+  - first:
+      213: 568984982533017654
+    second: Layer_07_Infinite_Terrain_3840x2160_40
+  - first:
+      213: -499230209651064572
+    second: Layer_07_Infinite_Terrain_3840x2160_41
+  - first:
+      213: 6380515821317776597
+    second: Layer_07_Infinite_Terrain_3840x2160_42
+  - first:
+      213: -2589608531263018623
+    second: Layer_07_Infinite_Terrain_3840x2160_43
+  - first:
+      213: -4301390535262805858
+    second: Layer_07_Infinite_Terrain_3840x2160_44
+  - first:
+      213: 3369019304844281107
+    second: Layer_07_Infinite_Terrain_3840x2160_45
+  - first:
+      213: -8286559004245915313
+    second: Layer_07_Infinite_Terrain_3840x2160_46
+  - first:
+      213: -5967490488707994954
+    second: Layer_07_Infinite_Terrain_3840x2160_47
+  - first:
+      213: 8787208009285477690
+    second: Layer_07_Infinite_Terrain_3840x2160_48
+  - first:
+      213: 7385601153935261148
+    second: Layer_07_Infinite_Terrain_3840x2160_49
+  - first:
+      213: 6256668715861224407
+    second: Layer_07_Infinite_Terrain_3840x2160_50
+  - first:
+      213: 1727834934946714093
+    second: Layer_07_Infinite_Terrain_3840x2160_51
+  - first:
+      213: -6399119335235649661
+    second: Layer_07_Infinite_Terrain_3840x2160_52
+  - first:
+      213: 1979247110682103252
+    second: Layer_07_Infinite_Terrain_3840x2160_53
+  - first:
+      213: 914778238414251772
+    second: Layer_07_Infinite_Terrain_3840x2160_54
+  - first:
+      213: -3737970164633240294
+    second: Layer_07_Infinite_Terrain_3840x2160_55
+  - first:
+      213: 4041893362817540494
+    second: Layer_07_Infinite_Terrain_3840x2160_56
+  - first:
+      213: -5669846896052158706
+    second: Layer_07_Infinite_Terrain_3840x2160_57
+  - first:
+      213: -2989577370210384726
+    second: Layer_07_Infinite_Terrain_3840x2160_58
+  - first:
+      213: 197533152659798788
+    second: Layer_07_Infinite_Terrain_3840x2160_59
+  - first:
+      213: -648276858273747198
+    second: Layer_07_Infinite_Terrain_3840x2160_60
+  - first:
+      213: -6804190950885563846
+    second: Layer_07_Infinite_Terrain_3840x2160_61
+  - first:
+      213: 249513386512602603
+    second: Layer_07_Infinite_Terrain_3840x2160_62
+  - first:
+      213: 6543262651631091045
+    second: Layer_07_Infinite_Terrain_3840x2160_63
+  - first:
+      213: 5435084067807240790
+    second: Layer_07_Infinite_Terrain_3840x2160_64
+  - first:
+      213: -1480876658879059575
+    second: Layer_07_Infinite_Terrain_3840x2160_65
+  - first:
+      213: -6622068557937369329
+    second: Layer_07_Infinite_Terrain_3840x2160_66
+  - first:
+      213: -8773684920846342559
+    second: Layer_07_Infinite_Terrain_3840x2160_67
+  - first:
+      213: 6044090774415525235
+    second: Layer_07_Infinite_Terrain_3840x2160_68
+  - first:
+      213: -4897492186301447879
+    second: Layer_07_Infinite_Terrain_3840x2160_69
+  - first:
+      213: 5852812954927505946
+    second: Layer_07_Infinite_Terrain_3840x2160_70
+  - first:
+      213: -159260575234773859
+    second: Layer_07_Infinite_Terrain_3840x2160_71
+  - first:
+      213: 5452281348043489603
+    second: Layer_07_Infinite_Terrain_3840x2160_72
+  - first:
+      213: 597557165333164742
+    second: Layer_07_Infinite_Terrain_3840x2160_73
+  - first:
+      213: -3593980253230590864
+    second: Layer_07_Infinite_Terrain_3840x2160_74
+  - first:
+      213: -8983416538829451045
+    second: Layer_07_Infinite_Terrain_3840x2160_75
+  - first:
+      213: 3266600742568701577
+    second: Layer_07_Infinite_Terrain_3840x2160_76
+  - first:
+      213: -2403289544499557221
+    second: Layer_07_Infinite_Terrain_3840x2160_77
+  - first:
+      213: -1025300015894556995
+    second: Layer_07_Infinite_Terrain_3840x2160_78
+  - first:
+      213: 4176273914224013668
+    second: Layer_07_Infinite_Terrain_3840x2160_79
+  - first:
+      213: -6226408064761939961
+    second: Layer_07_Infinite_Terrain_3840x2160_80
+  - first:
+      213: 791534059661803984
+    second: Layer_07_Infinite_Terrain_3840x2160_81
+  - first:
+      213: -8664363421635156462
+    second: Layer_07_Infinite_Terrain_3840x2160_82
+  - first:
+      213: 6582273349169123346
+    second: Layer_07_Infinite_Terrain_3840x2160_83
+  - first:
+      213: 5380010521839546497
+    second: Layer_07_Infinite_Terrain_3840x2160_84
+  - first:
+      213: 6093892702774700128
+    second: Layer_07_Infinite_Terrain_3840x2160_85
+  - first:
+      213: -7294101023645120875
+    second: Layer_07_Infinite_Terrain_3840x2160_86
+  - first:
+      213: 1923366060831390696
+    second: Layer_07_Infinite_Terrain_3840x2160_87
+  - first:
+      213: 5858394701075680140
+    second: Layer_07_Infinite_Terrain_3840x2160_88
+  - first:
+      213: 1062858748001079398
+    second: Layer_07_Infinite_Terrain_3840x2160_89
+  - first:
+      213: 2850978542133446483
+    second: Layer_07_Infinite_Terrain_3840x2160_90
+  - first:
+      213: 5246919094177846134
+    second: Layer_07_Infinite_Terrain_3840x2160_91
+  - first:
+      213: -4536548717932169819
+    second: Layer_07_Infinite_Terrain_3840x2160_92
+  - first:
+      213: -7559331369872006036
+    second: Layer_07_Infinite_Terrain_3840x2160_93
+  - first:
+      213: 4257597162728987033
+    second: Layer_07_Infinite_Terrain_3840x2160_94
+  - first:
+      213: -1052444795095578691
+    second: Layer_07_Infinite_Terrain_3840x2160_95
+  - first:
+      213: -9010999925094588211
+    second: Layer_07_Infinite_Terrain_3840x2160_96
+  - first:
+      213: 9193204264846561454
+    second: Layer_07_Infinite_Terrain_3840x2160_97
+  - first:
+      213: -8753226617167256008
+    second: Layer_07_Infinite_Terrain_3840x2160_98
+  - first:
+      213: -5422806579484247461
+    second: Layer_07_Infinite_Terrain_3840x2160_99
+  - first:
+      213: 1364278157364458766
+    second: Layer_07_Infinite_Terrain_3840x2160_100
+  - first:
+      213: 189348853981550063
+    second: Layer_07_Infinite_Terrain_3840x2160_101
+  - first:
+      213: 2497440685985272239
+    second: Layer_07_Infinite_Terrain_3840x2160_102
+  - first:
+      213: 5145459417860207240
+    second: Layer_07_Infinite_Terrain_3840x2160_103
+  - first:
+      213: 921458344185757941
+    second: Layer_07_Infinite_Terrain_3840x2160_104
+  - first:
+      213: 967791376756170386
+    second: Layer_07_Infinite_Terrain_3840x2160_105
+  - first:
+      213: -3380999846540882625
+    second: Layer_07_Infinite_Terrain_3840x2160_106
+  - first:
+      213: -4210130483507784376
+    second: Layer_07_Infinite_Terrain_3840x2160_107
+  - first:
+      213: -8555512382697649270
+    second: Layer_07_Infinite_Terrain_3840x2160_108
+  - first:
+      213: 1725458027905571831
+    second: Layer_07_Infinite_Terrain_3840x2160_109
+  - first:
+      213: -8902282510545120932
+    second: Layer_07_Infinite_Terrain_3840x2160_110
+  - first:
+      213: -5528823007741667094
+    second: Layer_07_Infinite_Terrain_3840x2160_111
+  - first:
+      213: 5331071522966412526
+    second: Layer_07_Infinite_Terrain_3840x2160_112
+  - first:
+      213: -669330691199993686
+    second: Layer_07_Infinite_Terrain_3840x2160_113
+  - first:
+      213: -6474203737318546631
+    second: Layer_07_Infinite_Terrain_3840x2160_114
+  - first:
+      213: 2351365720559475285
+    second: Layer_07_Infinite_Terrain_3840x2160_115
+  - first:
+      213: 6363167880268668798
+    second: Layer_07_Infinite_Terrain_3840x2160_116
+  - first:
+      213: -2789438222137668887
+    second: Layer_07_Infinite_Terrain_3840x2160_117
+  - first:
+      213: 881760596997421750
+    second: Layer_07_Infinite_Terrain_3840x2160_118
+  - first:
+      213: 4520829947291599354
+    second: Layer_07_Infinite_Terrain_3840x2160_119
+  - first:
+      213: 6255038211331847322
+    second: Layer_07_Infinite_Terrain_3840x2160_120
+  - first:
+      213: -4632243514302684705
+    second: Layer_07_Infinite_Terrain_3840x2160_121
+  - first:
+      213: 6042718831647628829
+    second: Layer_07_Infinite_Terrain_3840x2160_122
+  - first:
+      213: 5130394147151312469
+    second: Layer_07_Infinite_Terrain_3840x2160_123
+  - first:
+      213: 199946708531811353
+    second: Layer_07_Infinite_Terrain_3840x2160_124
+  - first:
+      213: -1776286034270572244
+    second: Layer_07_Infinite_Terrain_3840x2160_125
+  - first:
+      213: -6198406672527872019
+    second: Layer_07_Infinite_Terrain_3840x2160_126
+  - first:
+      213: -7439427237604045727
+    second: Layer_07_Infinite_Terrain_3840x2160_127
+  - first:
+      213: 7358615598876478871
+    second: Layer_07_Infinite_Terrain_3840x2160_128
+  - first:
+      213: -4721597416015806551
+    second: Layer_07_Infinite_Terrain_3840x2160_129
+  - first:
+      213: 104114946951184143
+    second: Layer_07_Infinite_Terrain_3840x2160_130
+  - first:
+      213: 8651365302856244976
+    second: Layer_07_Infinite_Terrain_3840x2160_131
+  - first:
+      213: 7400808742195198153
+    second: Layer_07_Infinite_Terrain_3840x2160_132
+  - first:
+      213: -8887675730874267280
+    second: Layer_07_Infinite_Terrain_3840x2160_133
+  - first:
+      213: -4031653335650986091
+    second: Layer_07_Infinite_Terrain_3840x2160_134
+  - first:
+      213: 8321292244376430353
+    second: Layer_07_Infinite_Terrain_3840x2160_135
+  - first:
+      213: -2588422743452292137
+    second: Layer_07_Infinite_Terrain_3840x2160_136
+  - first:
+      213: -1057610357087700984
+    second: Layer_07_Infinite_Terrain_3840x2160_137
+  - first:
+      213: -7463901979599971821
+    second: Layer_07_Infinite_Terrain_3840x2160_138
+  - first:
+      213: 666430508388424860
+    second: Layer_07_Infinite_Terrain_3840x2160_139
+  - first:
+      213: -5795224593820241240
+    second: Layer_07_Infinite_Terrain_3840x2160_140
+  - first:
+      213: 7456278080579740273
+    second: Layer_07_Infinite_Terrain_3840x2160_141
+  - first:
+      213: 3648777824753340571
+    second: Layer_07_Infinite_Terrain_3840x2160_142
+  - first:
+      213: 5355418917748480640
+    second: Layer_07_Infinite_Terrain_3840x2160_143
+  - first:
+      213: -3881981367568656933
+    second: Layer_07_Infinite_Terrain_3840x2160_144
+  - first:
+      213: -2253917112915994254
+    second: Layer_07_Infinite_Terrain_3840x2160_145
+  - first:
+      213: 4867736959099440828
+    second: Layer_07_Infinite_Terrain_3840x2160_146
+  - first:
+      213: -3339619579652692397
+    second: Layer_07_Infinite_Terrain_3840x2160_147
+  - first:
+      213: -3727513781190931461
+    second: Layer_07_Infinite_Terrain_3840x2160_148
+  - first:
+      213: -2160621217390726478
+    second: Layer_07_Infinite_Terrain_3840x2160_149
+  - first:
+      213: -8242514113989220495
+    second: Layer_07_Infinite_Terrain_3840x2160_150
+  - first:
+      213: -3108128467611974801
+    second: Layer_07_Infinite_Terrain_3840x2160_151
+  - first:
+      213: -9169338393916909338
+    second: Layer_07_Infinite_Terrain_3840x2160_152
+  - first:
+      213: 6671810461566529331
+    second: Layer_07_Infinite_Terrain_3840x2160_153
+  - first:
+      213: 7753605730127087357
+    second: Layer_07_Infinite_Terrain_3840x2160_154
+  - first:
+      213: 3146263155568744427
+    second: Layer_07_Infinite_Terrain_3840x2160_155
+  - first:
+      213: 7297922025441448179
+    second: Layer_07_Infinite_Terrain_3840x2160_156
+  - first:
+      213: -1398052829423896722
+    second: Layer_07_Infinite_Terrain_3840x2160_157
+  - first:
+      213: -8124407664884691620
+    second: Layer_07_Infinite_Terrain_3840x2160_158
+  - first:
+      213: -3420279666421484772
+    second: Layer_07_Infinite_Terrain_3840x2160_159
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1078
+        width: 302
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 997bb7afb37b52680800000000000000
+      internalID: -8780410430255548519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_1
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 669
+        width: 101
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ef68faf076afc30800000000000000
+      internalID: 4393937703520370319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_2
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 561
+        width: 78
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291f7f3d640de4210800000000000000
+      internalID: 1319220743488663954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_3
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 1661
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1bd626a37c7e8a0800000000000000
+      internalID: -6275828502144110138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_4
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 1730
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388c1121cc2cbe2f0800000000000000
+      internalID: -942445515271714685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_5
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 715
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c690661da6da385b0800000000000000
+      internalID: -5367255656604235412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_6
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 763
+        width: 122
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f71857098c96300800000000000000
+      internalID: 245948177440669474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_7
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 648
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1effffecaaf7df0800000000000000
+      internalID: -180237654036586065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_8
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 582
+        width: 142
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859a3742e1c1698f0800000000000000
+      internalID: -534208590010668712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_9
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 715
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8ab76987abe8fe0800000000000000
+      internalID: -1184804624868333369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_10
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 609
+        width: 147
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3149cd980a2504710800000000000000
+      internalID: 1675429910843003923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_11
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 1340
+        width: 241
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd59a12c70d7f6f90800000000000000
+      internalID: -6958205426989361699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_12
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 832
+        width: 139
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbe4aa1173ed77c0800000000000000
+      internalID: -4071848413155234853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_13
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 1760
+        width: 818
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0b53d7ee658b610800000000000000
+      internalID: 1637154046852051174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_14
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 669
+        width: 44
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b6d49bcb8934e980800000000000000
+      internalID: -8510614123244628301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_15
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 650
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fd8074d43dec340800000000000000
+      internalID: 4886074974601273150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_16
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 706
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30dd0eaf87aa32b30800000000000000
+      internalID: 4261437109004459267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_17
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 729
+        width: 24
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4290a8c019bc752b0800000000000000
+      internalID: -5595780188143482588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_18
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 915
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a827cd85c914f50c0800000000000000
+      internalID: -4584873755878329718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_19
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 580
+        width: 128
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218e9bc4524372970800000000000000
+      internalID: 8730003737486682130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_20
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 800
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7200fd758ed212880800000000000000
+      internalID: -8637572134390005721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_21
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 763
+        width: 69
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be1915d6d2f6bd20800000000000000
+      internalID: 3294087181980212915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_22
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 547
+        width: 111
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed486190afb8b150800000000000000
+      internalID: 5888667209142128105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_23
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 669
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5afe11402afb7aa30800000000000000
+      internalID: 4226557477884391333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_24
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 683
+        width: 59
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1f42d2913c4be80800000000000000
+      internalID: -8163685711616871979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_25
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 717
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03abace8adb8ccec0800000000000000
+      internalID: -3545305035832640976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_26
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 715
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a7afcbe109efd10800000000000000
+      internalID: 2161323332878367250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_27
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 632
+        width: 18
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e3b2df36450d4130800000000000000
+      internalID: 3552501480341812197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_28
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 538
+        width: 199
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db32feebc4dc4570800000000000000
+      internalID: 8452364573019880404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_29
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 800
+        width: 92
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721cf286cd5f54220800000000000000
+      internalID: 2469650297672155431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_30
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 722
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d5745b890461dd0800000000000000
+      internalID: -2515752317219283671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_31
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 736
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18948e419e9d2bc0800000000000000
+      internalID: -3806211763133442022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_32
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 687
+        width: 131
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b9a19399847d600800000000000000
+      internalID: 492942507145599885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_33
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 1064
+        width: 135
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6805481f679e3b70800000000000000
+      internalID: 8880702018625538155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_34
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 1059
+        width: 104
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 551d28c887ca5d9e0800000000000000
+      internalID: -1597180859079536299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_35
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 719
+        width: 214
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557842de04db28dd0800000000000000
+      internalID: -2485215957800941739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_36
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 667
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c1dfc98727767b0800000000000000
+      internalID: -5231086579812066253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_37
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 667
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b917bcaecf3419ab0800000000000000
+      internalID: -5003142957481889381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_38
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 687
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0527a9266986d1460800000000000000
+      internalID: 7214037173226074704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_39
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 667
+        width: 18
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5e38d2449d9ff30800000000000000
+      internalID: 4609954580435035587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_40
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 669
+        width: 28
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6309966b3d075e700800000000000000
+      internalID: 568984982533017654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_41
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 763
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401ca94f4c06219f0800000000000000
+      internalID: -499230209651064572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_42
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 669
+        width: 1084
+        height: 1447
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4e76585552c8850800000000000000
+      internalID: 6380515821317776597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_43
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 722
+        width: 18
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1892fbad2ccdf0cd0800000000000000
+      internalID: -2589608531263018623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_44
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 1879
+        width: 6
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90ee6119146e44c0800000000000000
+      internalID: -4301390535262805858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_45
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 752
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3154daa353921ce20800000000000000
+      internalID: 3369019304844281107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_46
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 671
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f498b9d5d7a300d80800000000000000
+      internalID: -8286559004245915313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_47
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 697
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6baa90484073f2da0800000000000000
+      internalID: -5967490488707994954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_48
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 936
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35ade8b02f62f970800000000000000
+      internalID: 8787208009285477690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_49
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 834
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cddb6017e1dee7660800000000000000
+      internalID: 7385601153935261148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_50
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 674
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db253e3c0724d650800000000000000
+      internalID: 6256668715861224407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_51
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 1466
+        width: 41
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1520808b08af710800000000000000
+      internalID: 1727834934946714093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_52
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 650
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ff1fb5ed2c137a0800000000000000
+      internalID: -6399119335235649661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_53
+      rect:
+        serializedVersion: 2
+        x: 1903
+        y: 650
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddcceab2c2b77b10800000000000000
+      internalID: 1979247110682103252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_54
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 685
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf660fc06f1f1bc00800000000000000
+      internalID: 914778238414251772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_55
+      rect:
+        serializedVersion: 2
+        x: 2179
+        y: 910
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1df60c90ff002cc0800000000000000
+      internalID: -3737970164633240294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_56
+      rect:
+        serializedVersion: 2
+        x: 2192
+        y: 674
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81afbe3990b71830800000000000000
+      internalID: 4041893362817540494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_57
+      rect:
+        serializedVersion: 2
+        x: 2197
+        y: 915
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fb5f5c948a051b0800000000000000
+      internalID: -5669846896052158706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_58
+      rect:
+        serializedVersion: 2
+        x: 2204
+        y: 674
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa44014a833e286d0800000000000000
+      internalID: -2989577370210384726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_59
+      rect:
+        serializedVersion: 2
+        x: 2215
+        y: 673
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b76a31b57cdb200800000000000000
+      internalID: 197533152659798788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_60
+      rect:
+        serializedVersion: 2
+        x: 2218
+        y: 678
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20fac72d1abd007f0800000000000000
+      internalID: -648276858273747198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_61
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 724
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32e98c5168a291a0800000000000000
+      internalID: -6804190950885563846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_62
+      rect:
+        serializedVersion: 2
+        x: 2268
+        y: 724
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5d9c16a13767300800000000000000
+      internalID: 249513386512602603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_63
+      rect:
+        serializedVersion: 2
+        x: 2300
+        y: 669
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d3d86c6b65eca50800000000000000
+      internalID: 6543262651631091045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_64
+      rect:
+        serializedVersion: 2
+        x: 2309
+        y: 655
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6522902d92c4d6b40800000000000000
+      internalID: 5435084067807240790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_65
+      rect:
+        serializedVersion: 2
+        x: 2323
+        y: 703
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989a857568ed27be0800000000000000
+      internalID: -1480876658879059575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_66
+      rect:
+        serializedVersion: 2
+        x: 2341
+        y: 651
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f1cd55bbfa914a0800000000000000
+      internalID: -6622068557937369329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_67
+      rect:
+        serializedVersion: 2
+        x: 2369
+        y: 605
+        width: 83
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166a0c9ac0c9d3680800000000000000
+      internalID: -8773684920846342559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_68
+      rect:
+        serializedVersion: 2
+        x: 2415
+        y: 777
+        width: 83
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 375c04f498ce0e350800000000000000
+      internalID: 6044090774415525235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_69
+      rect:
+        serializedVersion: 2
+        x: 2415
+        y: 719
+        width: 9
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9314049fdcc980cb0800000000000000
+      internalID: -4897492186301447879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_70
+      rect:
+        serializedVersion: 2
+        x: 2509
+        y: 763
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12224b7f5e593150800000000000000
+      internalID: 5852812954927505946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_71
+      rect:
+        serializedVersion: 2
+        x: 2525
+        y: 752
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c2862c9513acdf0800000000000000
+      internalID: -159260575234773859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_72
+      rect:
+        serializedVersion: 2
+        x: 2530
+        y: 628
+        width: 82
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341ce95aff46aab40800000000000000
+      internalID: 5452281348043489603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_73
+      rect:
+        serializedVersion: 2
+        x: 2543
+        y: 724
+        width: 51
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c23cac6313fa4800800000000000000
+      internalID: 597557165333164742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_74
+      rect:
+        serializedVersion: 2
+        x: 2562
+        y: 823
+        width: 48
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0741c6c500e9f1ec0800000000000000
+      internalID: -3593980253230590864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_75
+      rect:
+        serializedVersion: 2
+        x: 2594
+        y: 497
+        width: 218
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd093bd014e745380800000000000000
+      internalID: -8983416538829451045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_76
+      rect:
+        serializedVersion: 2
+        x: 2599
+        y: 761
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ea5d3711c455d20800000000000000
+      internalID: 3266600742568701577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_77
+      rect:
+        serializedVersion: 2
+        x: 2599
+        y: 743
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c81b774ecc5aed0800000000000000
+      internalID: -2403289544499557221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_78
+      rect:
+        serializedVersion: 2
+        x: 2608
+        y: 752
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe076c511765c1f0800000000000000
+      internalID: -1025300015894556995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_79
+      rect:
+        serializedVersion: 2
+        x: 2612
+        y: 759
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4617d068ffa15f930800000000000000
+      internalID: 4176273914224013668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_80
+      rect:
+        serializedVersion: 2
+        x: 2645
+        y: 671
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708bc31aada5799a0800000000000000
+      internalID: -6226408064761939961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_81
+      rect:
+        serializedVersion: 2
+        x: 2649
+        y: 665
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1c3c598081cfa00800000000000000
+      internalID: 791534059661803984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_82
+      rect:
+        serializedVersion: 2
+        x: 2670
+        y: 676
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2166c80bf5ff1c780800000000000000
+      internalID: -8664363421635156462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_83
+      rect:
+        serializedVersion: 2
+        x: 2672
+        y: 605
+        width: 1132
+        height: 1323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2101fb79cbee85b50800000000000000
+      internalID: 6582273349169123346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_84
+      rect:
+        serializedVersion: 2
+        x: 2711
+        y: 706
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1803c1aa013a9aa40800000000000000
+      internalID: 5380010521839546497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_85
+      rect:
+        serializedVersion: 2
+        x: 2720
+        y: 706
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0682b38502bd19450800000000000000
+      internalID: 6093892702774700128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_86
+      rect:
+        serializedVersion: 2
+        x: 2840
+        y: 719
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596c1d9c3c526ca90800000000000000
+      internalID: -7294101023645120875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_87
+      rect:
+        serializedVersion: 2
+        x: 2849
+        y: 703
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ebb5eced3b21ba10800000000000000
+      internalID: 1923366060831390696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_88
+      rect:
+        serializedVersion: 2
+        x: 2876
+        y: 701
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b85a701f23d4150800000000000000
+      internalID: 5858394701075680140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_89
+      rect:
+        serializedVersion: 2
+        x: 2881
+        y: 669
+        width: 46
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6605509666800ce00800000000000000
+      internalID: 1062858748001079398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_90
+      rect:
+        serializedVersion: 2
+        x: 2941
+        y: 655
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357002201e5b09720800000000000000
+      internalID: 2850978542133446483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_91
+      rect:
+        serializedVersion: 2
+        x: 2950
+        y: 557
+        width: 110
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6735fa5ed1dc0d840800000000000000
+      internalID: 5246919094177846134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_92
+      rect:
+        serializedVersion: 2
+        x: 2968
+        y: 662
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a536690af0fa01c0800000000000000
+      internalID: -4536548717932169819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_93
+      rect:
+        serializedVersion: 2
+        x: 3005
+        y: 701
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64ef4f8b2cd71790800000000000000
+      internalID: -7559331369872006036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_94
+      rect:
+        serializedVersion: 2
+        x: 3083
+        y: 786
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9991c21df06061b30800000000000000
+      internalID: 4257597162728987033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_95
+      rect:
+        serializedVersion: 2
+        x: 3097
+        y: 796
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db78e92f807f461f0800000000000000
+      internalID: -1052444795095578691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_96
+      rect:
+        serializedVersion: 2
+        x: 3106
+        y: 706
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc06aa97f4f72f280800000000000000
+      internalID: -9010999925094588211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_97
+      rect:
+        serializedVersion: 2
+        x: 3116
+        y: 720
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea019c93292d49f70800000000000000
+      internalID: 9193204264846561454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_98
+      rect:
+        serializedVersion: 2
+        x: 3249
+        y: 706
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836604da4ca468680800000000000000
+      internalID: -8753226617167256008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_99
+      rect:
+        serializedVersion: 2
+        x: 3384
+        y: 715
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ab030b5225eb4b0800000000000000
+      internalID: -5422806579484247461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_100
+      rect:
+        serializedVersion: 2
+        x: 3416
+        y: 628
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05788081c3eee210800000000000000
+      internalID: 1364278157364458766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_101
+      rect:
+        serializedVersion: 2
+        x: 3637
+        y: 669
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5923c87c3b0a200800000000000000
+      internalID: 189348853981550063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_102
+      rect:
+        serializedVersion: 2
+        x: 3731
+        y: 637
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa192c76211b8a220800000000000000
+      internalID: 2497440685985272239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_103
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 589
+        width: 29
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882feb72418586740800000000000000
+      internalID: 5145459417860207240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_104
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 655
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f003806b7da9cc00800000000000000
+      internalID: 921458344185757941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_105
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 584
+        width: 66
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29edc3c21294e6d00800000000000000
+      internalID: 967791376756170386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_106
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 552
+        width: 156
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3dc7498d864411d0800000000000000
+      internalID: -3380999846540882625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_107
+      rect:
+        serializedVersion: 2
+        x: 3175
+        y: 650
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8459978a1ac9295c0800000000000000
+      internalID: -4210130483507784376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_108
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 591
+        width: 10
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8bc9d521d6b44980800000000000000
+      internalID: -8555512382697649270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_109
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 646
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb582c3fee02f710800000000000000
+      internalID: 1725458027905571831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_110
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 632
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5119c4193db47480800000000000000
+      internalID: -8902282510545120932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_111
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 554
+        width: 73
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae81d8574cca543b0800000000000000
+      internalID: -5528823007741667094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_112
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 642
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec1d9e0e45cbf940800000000000000
+      internalID: 5331071522966412526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_113
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 593
+        width: 94
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8f1c9584f06b6f0800000000000000
+      internalID: -669330691199993686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_114
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 646
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9332f91b0020726a0800000000000000
+      internalID: -6474203737318546631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_115
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 646
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a5afe2aaab1a020800000000000000
+      internalID: 2351365720559475285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_116
+      rect:
+        serializedVersion: 2
+        x: 2821
+        y: 632
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7fd69d39738e4850800000000000000
+      internalID: 6363167880268668798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_117
+      rect:
+        serializedVersion: 2
+        x: 3458
+        y: 632
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea469e47bce949d0800000000000000
+      internalID: -2789438222137668887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_118
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 584
+        width: 30
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bab7f85794ac3c00800000000000000
+      internalID: 881760596997421750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_119
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 637
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1834a72e63dbe30800000000000000
+      internalID: 4520829947291599354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_120
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 575
+        width: 99
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94fde2dc1c5ec650800000000000000
+      internalID: 6255038211331847322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_121
+      rect:
+        serializedVersion: 2
+        x: 2493
+        y: 534
+        width: 74
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1a1e00117f6bfb0800000000000000
+      internalID: -4632243514302684705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_122
+      rect:
+        serializedVersion: 2
+        x: 3157
+        y: 637
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e9bedf2cc0cd350800000000000000
+      internalID: 6042718831647628829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_123
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 3840
+        height: 618
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55672ba7b42d23740800000000000000
+      internalID: 5130394147151312469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_124
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 602
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9141c08d87a56c200800000000000000
+      internalID: 199946708531811353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_125
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 607
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21b0d3534d5957e0800000000000000
+      internalID: -1776286034270572244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_126
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 582
+        width: 14
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: defa09ec8f5daf9a0800000000000000
+      internalID: -6198406672527872019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_127
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 593
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16cce3ad758d1c890800000000000000
+      internalID: -7439427237604045727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_128
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 609
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d4ea946ed0f1660800000000000000
+      internalID: 7358615598876478871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_129
+      rect:
+        serializedVersion: 2
+        x: 2227
+        y: 533
+        width: 70
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9afb9fd8a24897eb0800000000000000
+      internalID: -4721597416015806551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_130
+      rect:
+        serializedVersion: 2
+        x: 2452
+        y: 584
+        width: 36
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f75dc1ef3e17100800000000000000
+      internalID: 104114946951184143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_131
+      rect:
+        serializedVersion: 2
+        x: 2489
+        y: 611
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fed2e2f7e2df0870800000000000000
+      internalID: 8651365302856244976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_132
+      rect:
+        serializedVersion: 2
+        x: 3246
+        y: 524
+        width: 115
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c876210754f4b660800000000000000
+      internalID: 7400808742195198153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_133
+      rect:
+        serializedVersion: 2
+        x: 3301
+        y: 607
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079016ef202a8a480800000000000000
+      internalID: -8887675730874267280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_134
+      rect:
+        serializedVersion: 2
+        x: 3412
+        y: 575
+        width: 23
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597110fd6a0bc08c0800000000000000
+      internalID: -4031653335650986091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_135
+      rect:
+        serializedVersion: 2
+        x: 3540
+        y: 561
+        width: 39
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117254a453b2b7370800000000000000
+      internalID: 8321292244376430353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_136
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 593
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbebf79a33141cd0800000000000000
+      internalID: -2588422743452292137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_137
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 573
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8087303dbfc9251f0800000000000000
+      internalID: -1057610357087700984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_138
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 584
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31adb9be1b4ea6890800000000000000
+      internalID: -7463901979599971821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_139
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 561
+        width: 43
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c99f73403af3900800000000000000
+      internalID: 666430508388424860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_140
+      rect:
+        serializedVersion: 2
+        x: 1682
+        y: 575
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2bcb3bfe9339fa0800000000000000
+      internalID: -5795224593820241240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_141
+      rect:
+        serializedVersion: 2
+        x: 1747
+        y: 584
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172ac73c8650a7760800000000000000
+      internalID: 7456278080579740273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_142
+      rect:
+        serializedVersion: 2
+        x: 3152
+        y: 591
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90debc791013a230800000000000000
+      internalID: 3648777824753340571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_143
+      rect:
+        serializedVersion: 2
+        x: 3393
+        y: 591
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a1ec7a125425a40800000000000000
+      internalID: 5355418917748480640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_144
+      rect:
+        serializedVersion: 2
+        x: 3402
+        y: 582
+        width: 10
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd59269838e602ac0800000000000000
+      internalID: -3881981367568656933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_145
+      rect:
+        serializedVersion: 2
+        x: 3573
+        y: 586
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279d77bd35a78b0e0800000000000000
+      internalID: -2253917112915994254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_146
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 575
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe892359fcad8340800000000000000
+      internalID: 4867736959099440828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_147
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 566
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356acd5bfa947a1d0800000000000000
+      internalID: -3339619579652692397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_148
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 561
+        width: 9
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfbcdb817f5354cc0800000000000000
+      internalID: -3727513781190931461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_149
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 566
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2f043437ee302e0800000000000000
+      internalID: -2160621217390726478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_150
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 570
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17767838515bc9d80800000000000000
+      internalID: -8242514113989220495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_151
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 570
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6385b350a5bdd4d0800000000000000
+      internalID: -3108128467611974801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_152
+      rect:
+        serializedVersion: 2
+        x: 2424
+        y: 565
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e85b3ddf47ffb080800000000000000
+      internalID: -9169338393916909338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_153
+      rect:
+        serializedVersion: 2
+        x: 2597
+        y: 552
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f686a1448079c50800000000000000
+      internalID: 6671810461566529331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_154
+      rect:
+        serializedVersion: 2
+        x: 2844
+        y: 561
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df688a8c4575a9b60800000000000000
+      internalID: 7753605730127087357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_155
+      rect:
+        serializedVersion: 2
+        x: 3097
+        y: 575
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7139d9ba5c9ab20800000000000000
+      internalID: 3146263155568744427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_156
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 557
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0dfe48a6d674560800000000000000
+      internalID: 7297922025441448179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_157
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 538
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6775fcdb5e199ce0800000000000000
+      internalID: -1398052829423896722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_158
+      rect:
+        serializedVersion: 2
+        x: 2296
+        y: 556
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d4614164e404f80800000000000000
+      internalID: -8124407664884691620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_07_Infinite_Terrain_3840x2160_159
+      rect:
+        serializedVersion: 2
+        x: 3033
+        y: 547
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13b47ac3c9b880d0800000000000000
+      internalID: -3420279666421484772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Layer_07_Infinite_Terrain_3840x2160_0: -8780410430255548519
+      Layer_07_Infinite_Terrain_3840x2160_1: 4393937703520370319
+      Layer_07_Infinite_Terrain_3840x2160_10: 1675429910843003923
+      Layer_07_Infinite_Terrain_3840x2160_100: 1364278157364458766
+      Layer_07_Infinite_Terrain_3840x2160_101: 189348853981550063
+      Layer_07_Infinite_Terrain_3840x2160_102: 2497440685985272239
+      Layer_07_Infinite_Terrain_3840x2160_103: 5145459417860207240
+      Layer_07_Infinite_Terrain_3840x2160_104: 921458344185757941
+      Layer_07_Infinite_Terrain_3840x2160_105: 967791376756170386
+      Layer_07_Infinite_Terrain_3840x2160_106: -3380999846540882625
+      Layer_07_Infinite_Terrain_3840x2160_107: -4210130483507784376
+      Layer_07_Infinite_Terrain_3840x2160_108: -8555512382697649270
+      Layer_07_Infinite_Terrain_3840x2160_109: 1725458027905571831
+      Layer_07_Infinite_Terrain_3840x2160_11: -6958205426989361699
+      Layer_07_Infinite_Terrain_3840x2160_110: -8902282510545120932
+      Layer_07_Infinite_Terrain_3840x2160_111: -5528823007741667094
+      Layer_07_Infinite_Terrain_3840x2160_112: 5331071522966412526
+      Layer_07_Infinite_Terrain_3840x2160_113: -669330691199993686
+      Layer_07_Infinite_Terrain_3840x2160_114: -6474203737318546631
+      Layer_07_Infinite_Terrain_3840x2160_115: 2351365720559475285
+      Layer_07_Infinite_Terrain_3840x2160_116: 6363167880268668798
+      Layer_07_Infinite_Terrain_3840x2160_117: -2789438222137668887
+      Layer_07_Infinite_Terrain_3840x2160_118: 881760596997421750
+      Layer_07_Infinite_Terrain_3840x2160_119: 4520829947291599354
+      Layer_07_Infinite_Terrain_3840x2160_12: -4071848413155234853
+      Layer_07_Infinite_Terrain_3840x2160_120: 6255038211331847322
+      Layer_07_Infinite_Terrain_3840x2160_121: -4632243514302684705
+      Layer_07_Infinite_Terrain_3840x2160_122: 6042718831647628829
+      Layer_07_Infinite_Terrain_3840x2160_123: 5130394147151312469
+      Layer_07_Infinite_Terrain_3840x2160_124: 199946708531811353
+      Layer_07_Infinite_Terrain_3840x2160_125: -1776286034270572244
+      Layer_07_Infinite_Terrain_3840x2160_126: -6198406672527872019
+      Layer_07_Infinite_Terrain_3840x2160_127: -7439427237604045727
+      Layer_07_Infinite_Terrain_3840x2160_128: 7358615598876478871
+      Layer_07_Infinite_Terrain_3840x2160_129: -4721597416015806551
+      Layer_07_Infinite_Terrain_3840x2160_13: 1637154046852051174
+      Layer_07_Infinite_Terrain_3840x2160_130: 104114946951184143
+      Layer_07_Infinite_Terrain_3840x2160_131: 8651365302856244976
+      Layer_07_Infinite_Terrain_3840x2160_132: 7400808742195198153
+      Layer_07_Infinite_Terrain_3840x2160_133: -8887675730874267280
+      Layer_07_Infinite_Terrain_3840x2160_134: -4031653335650986091
+      Layer_07_Infinite_Terrain_3840x2160_135: 8321292244376430353
+      Layer_07_Infinite_Terrain_3840x2160_136: -2588422743452292137
+      Layer_07_Infinite_Terrain_3840x2160_137: -1057610357087700984
+      Layer_07_Infinite_Terrain_3840x2160_138: -7463901979599971821
+      Layer_07_Infinite_Terrain_3840x2160_139: 666430508388424860
+      Layer_07_Infinite_Terrain_3840x2160_14: -8510614123244628301
+      Layer_07_Infinite_Terrain_3840x2160_140: -5795224593820241240
+      Layer_07_Infinite_Terrain_3840x2160_141: 7456278080579740273
+      Layer_07_Infinite_Terrain_3840x2160_142: 3648777824753340571
+      Layer_07_Infinite_Terrain_3840x2160_143: 5355418917748480640
+      Layer_07_Infinite_Terrain_3840x2160_144: -3881981367568656933
+      Layer_07_Infinite_Terrain_3840x2160_145: -2253917112915994254
+      Layer_07_Infinite_Terrain_3840x2160_146: 4867736959099440828
+      Layer_07_Infinite_Terrain_3840x2160_147: -3339619579652692397
+      Layer_07_Infinite_Terrain_3840x2160_148: -3727513781190931461
+      Layer_07_Infinite_Terrain_3840x2160_149: -2160621217390726478
+      Layer_07_Infinite_Terrain_3840x2160_15: 4886074974601273150
+      Layer_07_Infinite_Terrain_3840x2160_150: -8242514113989220495
+      Layer_07_Infinite_Terrain_3840x2160_151: -3108128467611974801
+      Layer_07_Infinite_Terrain_3840x2160_152: -9169338393916909338
+      Layer_07_Infinite_Terrain_3840x2160_153: 6671810461566529331
+      Layer_07_Infinite_Terrain_3840x2160_154: 7753605730127087357
+      Layer_07_Infinite_Terrain_3840x2160_155: 3146263155568744427
+      Layer_07_Infinite_Terrain_3840x2160_156: 7297922025441448179
+      Layer_07_Infinite_Terrain_3840x2160_157: -1398052829423896722
+      Layer_07_Infinite_Terrain_3840x2160_158: -8124407664884691620
+      Layer_07_Infinite_Terrain_3840x2160_159: -3420279666421484772
+      Layer_07_Infinite_Terrain_3840x2160_16: 4261437109004459267
+      Layer_07_Infinite_Terrain_3840x2160_17: -5595780188143482588
+      Layer_07_Infinite_Terrain_3840x2160_18: -4584873755878329718
+      Layer_07_Infinite_Terrain_3840x2160_19: 8730003737486682130
+      Layer_07_Infinite_Terrain_3840x2160_2: 1319220743488663954
+      Layer_07_Infinite_Terrain_3840x2160_20: -8637572134390005721
+      Layer_07_Infinite_Terrain_3840x2160_21: 3294087181980212915
+      Layer_07_Infinite_Terrain_3840x2160_22: 5888667209142128105
+      Layer_07_Infinite_Terrain_3840x2160_23: 4226557477884391333
+      Layer_07_Infinite_Terrain_3840x2160_24: -8163685711616871979
+      Layer_07_Infinite_Terrain_3840x2160_25: -3545305035832640976
+      Layer_07_Infinite_Terrain_3840x2160_26: 2161323332878367250
+      Layer_07_Infinite_Terrain_3840x2160_27: 3552501480341812197
+      Layer_07_Infinite_Terrain_3840x2160_28: 8452364573019880404
+      Layer_07_Infinite_Terrain_3840x2160_29: 2469650297672155431
+      Layer_07_Infinite_Terrain_3840x2160_3: -6275828502144110138
+      Layer_07_Infinite_Terrain_3840x2160_30: -2515752317219283671
+      Layer_07_Infinite_Terrain_3840x2160_31: -3806211763133442022
+      Layer_07_Infinite_Terrain_3840x2160_32: 492942507145599885
+      Layer_07_Infinite_Terrain_3840x2160_33: 8880702018625538155
+      Layer_07_Infinite_Terrain_3840x2160_34: -1597180859079536299
+      Layer_07_Infinite_Terrain_3840x2160_35: -2485215957800941739
+      Layer_07_Infinite_Terrain_3840x2160_36: -5231086579812066253
+      Layer_07_Infinite_Terrain_3840x2160_37: -5003142957481889381
+      Layer_07_Infinite_Terrain_3840x2160_38: 7214037173226074704
+      Layer_07_Infinite_Terrain_3840x2160_39: 4609954580435035587
+      Layer_07_Infinite_Terrain_3840x2160_4: -942445515271714685
+      Layer_07_Infinite_Terrain_3840x2160_40: 568984982533017654
+      Layer_07_Infinite_Terrain_3840x2160_41: -499230209651064572
+      Layer_07_Infinite_Terrain_3840x2160_42: 6380515821317776597
+      Layer_07_Infinite_Terrain_3840x2160_43: -2589608531263018623
+      Layer_07_Infinite_Terrain_3840x2160_44: -4301390535262805858
+      Layer_07_Infinite_Terrain_3840x2160_45: 3369019304844281107
+      Layer_07_Infinite_Terrain_3840x2160_46: -8286559004245915313
+      Layer_07_Infinite_Terrain_3840x2160_47: -5967490488707994954
+      Layer_07_Infinite_Terrain_3840x2160_48: 8787208009285477690
+      Layer_07_Infinite_Terrain_3840x2160_49: 7385601153935261148
+      Layer_07_Infinite_Terrain_3840x2160_5: -5367255656604235412
+      Layer_07_Infinite_Terrain_3840x2160_50: 6256668715861224407
+      Layer_07_Infinite_Terrain_3840x2160_51: 1727834934946714093
+      Layer_07_Infinite_Terrain_3840x2160_52: -6399119335235649661
+      Layer_07_Infinite_Terrain_3840x2160_53: 1979247110682103252
+      Layer_07_Infinite_Terrain_3840x2160_54: 914778238414251772
+      Layer_07_Infinite_Terrain_3840x2160_55: -3737970164633240294
+      Layer_07_Infinite_Terrain_3840x2160_56: 4041893362817540494
+      Layer_07_Infinite_Terrain_3840x2160_57: -5669846896052158706
+      Layer_07_Infinite_Terrain_3840x2160_58: -2989577370210384726
+      Layer_07_Infinite_Terrain_3840x2160_59: 197533152659798788
+      Layer_07_Infinite_Terrain_3840x2160_6: 245948177440669474
+      Layer_07_Infinite_Terrain_3840x2160_60: -648276858273747198
+      Layer_07_Infinite_Terrain_3840x2160_61: -6804190950885563846
+      Layer_07_Infinite_Terrain_3840x2160_62: 249513386512602603
+      Layer_07_Infinite_Terrain_3840x2160_63: 6543262651631091045
+      Layer_07_Infinite_Terrain_3840x2160_64: 5435084067807240790
+      Layer_07_Infinite_Terrain_3840x2160_65: -1480876658879059575
+      Layer_07_Infinite_Terrain_3840x2160_66: -6622068557937369329
+      Layer_07_Infinite_Terrain_3840x2160_67: -8773684920846342559
+      Layer_07_Infinite_Terrain_3840x2160_68: 6044090774415525235
+      Layer_07_Infinite_Terrain_3840x2160_69: -4897492186301447879
+      Layer_07_Infinite_Terrain_3840x2160_7: -180237654036586065
+      Layer_07_Infinite_Terrain_3840x2160_70: 5852812954927505946
+      Layer_07_Infinite_Terrain_3840x2160_71: -159260575234773859
+      Layer_07_Infinite_Terrain_3840x2160_72: 5452281348043489603
+      Layer_07_Infinite_Terrain_3840x2160_73: 597557165333164742
+      Layer_07_Infinite_Terrain_3840x2160_74: -3593980253230590864
+      Layer_07_Infinite_Terrain_3840x2160_75: -8983416538829451045
+      Layer_07_Infinite_Terrain_3840x2160_76: 3266600742568701577
+      Layer_07_Infinite_Terrain_3840x2160_77: -2403289544499557221
+      Layer_07_Infinite_Terrain_3840x2160_78: -1025300015894556995
+      Layer_07_Infinite_Terrain_3840x2160_79: 4176273914224013668
+      Layer_07_Infinite_Terrain_3840x2160_8: -534208590010668712
+      Layer_07_Infinite_Terrain_3840x2160_80: -6226408064761939961
+      Layer_07_Infinite_Terrain_3840x2160_81: 791534059661803984
+      Layer_07_Infinite_Terrain_3840x2160_82: -8664363421635156462
+      Layer_07_Infinite_Terrain_3840x2160_83: 6582273349169123346
+      Layer_07_Infinite_Terrain_3840x2160_84: 5380010521839546497
+      Layer_07_Infinite_Terrain_3840x2160_85: 6093892702774700128
+      Layer_07_Infinite_Terrain_3840x2160_86: -7294101023645120875
+      Layer_07_Infinite_Terrain_3840x2160_87: 1923366060831390696
+      Layer_07_Infinite_Terrain_3840x2160_88: 5858394701075680140
+      Layer_07_Infinite_Terrain_3840x2160_89: 1062858748001079398
+      Layer_07_Infinite_Terrain_3840x2160_9: -1184804624868333369
+      Layer_07_Infinite_Terrain_3840x2160_90: 2850978542133446483
+      Layer_07_Infinite_Terrain_3840x2160_91: 5246919094177846134
+      Layer_07_Infinite_Terrain_3840x2160_92: -4536548717932169819
+      Layer_07_Infinite_Terrain_3840x2160_93: -7559331369872006036
+      Layer_07_Infinite_Terrain_3840x2160_94: 4257597162728987033
+      Layer_07_Infinite_Terrain_3840x2160_95: -1052444795095578691
+      Layer_07_Infinite_Terrain_3840x2160_96: -9010999925094588211
+      Layer_07_Infinite_Terrain_3840x2160_97: 9193204264846561454
+      Layer_07_Infinite_Terrain_3840x2160_98: -8753226617167256008
+      Layer_07_Infinite_Terrain_3840x2160_99: -5422806579484247461
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

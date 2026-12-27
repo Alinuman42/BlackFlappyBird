@@ -1,0 +1,403 @@
+fileFormatVersion: 2
+guid: 3ab0d8bea94067e47b4773efbe3377cb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8110197488540331812
+    second: Layer_06_Foreground_Silhouettes_3840x2160_0
+  - first:
+      213: -6498653142380390620
+    second: Layer_06_Foreground_Silhouettes_3840x2160_1
+  - first:
+      213: 4895406518320240410
+    second: Layer_06_Foreground_Silhouettes_3840x2160_2
+  - first:
+      213: 8532266884464832557
+    second: Layer_06_Foreground_Silhouettes_3840x2160_3
+  - first:
+      213: -6295226891634375175
+    second: Layer_06_Foreground_Silhouettes_3840x2160_4
+  - first:
+      213: 6751067048309824949
+    second: Layer_06_Foreground_Silhouettes_3840x2160_5
+  - first:
+      213: 7216022410246118548
+    second: Layer_06_Foreground_Silhouettes_3840x2160_6
+  - first:
+      213: -3931748514050780219
+    second: Layer_06_Foreground_Silhouettes_3840x2160_7
+  - first:
+      213: 2171160947045459373
+    second: Layer_06_Foreground_Silhouettes_3840x2160_8
+  - first:
+      213: 1927145411545059170
+    second: Layer_06_Foreground_Silhouettes_3840x2160_9
+  - first:
+      213: -716343416675765309
+    second: Layer_06_Foreground_Silhouettes_3840x2160_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Layer_06_Foreground_Silhouettes_3840x2160_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1126
+        width: 1079
+        height: 1034
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f26ba65a53d8070800000000000000
+      internalID: 8110197488540331812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Foreground_Silhouettes_3840x2160_1
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 2132
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 427d0f9f56520d5a0800000000000000
+      internalID: -6498653142380390620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Foreground_Silhouettes_3840x2160_2
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 1939
+        width: 93
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a171c9b9a4affe340800000000000000
+      internalID: 4895406518320240410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Foreground_Silhouettes_3840x2160_3
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 2058
+        width: 70
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20fa598683b86670800000000000000
+      internalID: 8532266884464832557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Foreground_Silhouettes_3840x2160_4
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 1970
+        width: 106
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f585afde7cd2a8a0800000000000000
+      internalID: -6295226891634375175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Foreground_Silhouettes_3840x2160_5
+      rect:
+        serializedVersion: 2
+        x: 3588
+        y: 1781
+        width: 228
+        height: 379
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd1a5536bb90bd50800000000000000
+      internalID: 6751067048309824949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Foreground_Silhouettes_3840x2160_6
+      rect:
+        serializedVersion: 2
+        x: 3608
+        y: 1778
+        width: 28
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c5af56626742460800000000000000
+      internalID: 7216022410246118548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Foreground_Silhouettes_3840x2160_7
+      rect:
+        serializedVersion: 2
+        x: 2692
+        y: 0
+        width: 1148
+        height: 640
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c355d9ce8f9f69c0800000000000000
+      internalID: -3931748514050780219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Foreground_Silhouettes_3840x2160_8
+      rect:
+        serializedVersion: 2
+        x: 3709
+        y: 638
+        width: 46
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da568d6c063812e10800000000000000
+      internalID: 2171160947045459373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Foreground_Silhouettes_3840x2160_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1157
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26fcaa59a889eba10800000000000000
+      internalID: 1927145411545059170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Foreground_Silhouettes_3840x2160_10
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 0
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3f9d735790f06f0800000000000000
+      internalID: -716343416675765309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Layer_06_Foreground_Silhouettes_3840x2160_0: 8110197488540331812
+      Layer_06_Foreground_Silhouettes_3840x2160_1: -6498653142380390620
+      Layer_06_Foreground_Silhouettes_3840x2160_10: -716343416675765309
+      Layer_06_Foreground_Silhouettes_3840x2160_2: 4895406518320240410
+      Layer_06_Foreground_Silhouettes_3840x2160_3: 8532266884464832557
+      Layer_06_Foreground_Silhouettes_3840x2160_4: -6295226891634375175
+      Layer_06_Foreground_Silhouettes_3840x2160_5: 6751067048309824949
+      Layer_06_Foreground_Silhouettes_3840x2160_6: 7216022410246118548
+      Layer_06_Foreground_Silhouettes_3840x2160_7: -3931748514050780219
+      Layer_06_Foreground_Silhouettes_3840x2160_8: 2171160947045459373
+      Layer_06_Foreground_Silhouettes_3840x2160_9: 1927145411545059170
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

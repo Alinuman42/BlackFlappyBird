@@ -1,0 +1,403 @@
+fileFormatVersion: 2
+guid: e3212b4fca3fe994bbcb0d859f8c1aa0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4226726939007873095
+    second: Engel_Obstacles_Preview_0
+  - first:
+      213: 3077327358997931879
+    second: Engel_Obstacles_Preview_1
+  - first:
+      213: 3062711734117855181
+    second: Engel_Obstacles_Preview_2
+  - first:
+      213: -7044246495621994767
+    second: Engel_Obstacles_Preview_3
+  - first:
+      213: 2915650327314633452
+    second: Engel_Obstacles_Preview_4
+  - first:
+      213: -6114995877481973027
+    second: Engel_Obstacles_Preview_5
+  - first:
+      213: 3971514527589984951
+    second: Engel_Obstacles_Preview_6
+  - first:
+      213: 6002155040615274363
+    second: Engel_Obstacles_Preview_7
+  - first:
+      213: 2892826992858540164
+    second: Engel_Obstacles_Preview_8
+  - first:
+      213: 1238379420140751532
+    second: Engel_Obstacles_Preview_9
+  - first:
+      213: -2306572451171830058
+    second: Engel_Obstacles_Preview_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Engel_Obstacles_Preview_0
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 479
+        width: 207
+        height: 337
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7407322c1c958aa30800000000000000
+      internalID: 4226726939007873095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Engel_Obstacles_Preview_1
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 479
+        width: 207
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767a9aabdecd4ba20800000000000000
+      internalID: 3077327358997931879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Engel_Obstacles_Preview_2
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 479
+        width: 207
+        height: 647
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfe3816810f08a20800000000000000
+      internalID: 3062711734117855181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Engel_Obstacles_Preview_3
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 479
+        width: 207
+        height: 647
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6292e522fcd3e90800000000000000
+      internalID: -7044246495621994767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Engel_Obstacles_Preview_4
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 479
+        width: 207
+        height: 647
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce217d06688767820800000000000000
+      internalID: 2915650327314633452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Engel_Obstacles_Preview_5
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 206
+        width: 207
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda75b7e5ab232ba0800000000000000
+      internalID: -6114995877481973027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Engel_Obstacles_Preview_6
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 218
+        width: 207
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7baed4dbb67ad1730800000000000000
+      internalID: 3971514527589984951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Engel_Obstacles_Preview_7
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 226
+        width: 207
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7791ba6530fb4350800000000000000
+      internalID: 6002155040615274363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Engel_Obstacles_Preview_8
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 86
+        width: 207
+        height: 335
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488aef9b2d2652820800000000000000
+      internalID: 2892826992858540164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Engel_Obstacles_Preview_9
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 149
+        width: 207
+        height: 272
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caac4aa758b9f2110800000000000000
+      internalID: 1238379420140751532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Engel_Obstacles_Preview_10
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 56
+        width: 207
+        height: 365
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d6733f83986dffd0800000000000000
+      internalID: -2306572451171830058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 38bc6b47fa29f7c4eaa56c899b253239
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Engel_Obstacles_Preview_0: 4226726939007873095
+      Engel_Obstacles_Preview_1: 3077327358997931879
+      Engel_Obstacles_Preview_10: -2306572451171830058
+      Engel_Obstacles_Preview_2: 3062711734117855181
+      Engel_Obstacles_Preview_3: -7044246495621994767
+      Engel_Obstacles_Preview_4: 2915650327314633452
+      Engel_Obstacles_Preview_5: -6114995877481973027
+      Engel_Obstacles_Preview_6: 3971514527589984951
+      Engel_Obstacles_Preview_7: 6002155040615274363
+      Engel_Obstacles_Preview_8: 2892826992858540164
+      Engel_Obstacles_Preview_9: 1238379420140751532
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
