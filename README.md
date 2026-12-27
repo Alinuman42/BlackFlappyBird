@@ -2,6 +2,12 @@
 
 BlackFlappy Bird is a 2D dark fantasy arcade game inspired by classic flappy-style gameplay. Fly through a mysterious world filled with ancient ruins, glowing crystals, floating islands, and challenging obstacles.
 
+## Play the Game
+
+**[Play BlackFlappy Bird on itch.io](https://alinuman42.itch.io/blackflappy-bird)**
+
+Play for free directly in your browser or download the Windows version from the game page.
+
 ## Features
 
 - Atmospheric dark fantasy environment
